@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+runs/
+*.mp4
+*.avi
+*.mov
+.DS_Store
+.streamlit/secrets.toml
+.env
+dataset/
+weights/
